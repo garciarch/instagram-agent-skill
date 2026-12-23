@@ -1,7 +1,7 @@
 {
   "upstream": "Jakeschincariol/instagram-agent-skill",
   "upstream_sha": "d03c56bb598be770c60b201f94237e5d1a4268a6",
-  "last_successful_check": "2026-11-25T00:21:59.057342+00:00",
-  "release_version": "1.0.3",
+  "last_successful_check": "2026-12-23T09:52:46.331110+00:00",
+  "release_version": "1.0.4",
   "purpose": "Monthly release keeps the public fork schedule active."
 }
